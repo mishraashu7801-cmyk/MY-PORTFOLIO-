@@ -1,0 +1,19 @@
+h1{
+    color:rgb(255, 127, 127);
+    background-color:rgb(221, 220, 245); 
+}
+DIV{
+    background-color:rgb(220, 245, 230); 
+    color:rgb(49, 5, 143);
+}
+.image-row{
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Adjust the gap between images as needed */
+}
+.image-row img {
+    width: 300px; /* Adjust the width of images as needed */
+    height: 300px; /* Adjust the height of images as needed */
+  object-fit: cover; 
+  border-radius: 10px; /* Adjust the border radius of images as needed */
+}
